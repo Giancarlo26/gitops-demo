@@ -2,7 +2,7 @@
 
 replicaCount: 3
 image:
-  repository: ghcr.io/drschlaubi/hsfulda-argocd-demo/calendar-app
+  repository: ghcr.io/giancarlo26/gitops-demo/calendar-app
   tag: main
   pullPolicy: IfNotPresent
 service:
